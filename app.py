@@ -129,6 +129,6 @@ if st.button("Predict default risk", type="primary"):
         st.success("Model prediction: LOW RISK of default")
 
     st.caption(
-        "Note: this demo uses your 20 most important trained features; all other "
+        "Note: this demo uses 20 most important trained features; all other "
         "model inputs are filled with training-set medians/modes."
     )

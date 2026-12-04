@@ -1,4 +1,4 @@
-# Loan Default Risk Predictor
+# Loan Default Risk Predictor App
 
 A Streamlit app that predicts loan default risk using a Random Forest model
 trained on the Home Credit Default Risk dataset.
